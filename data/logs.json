@@ -1,0 +1,7 @@
+[
+  {"level": "ERROR", "msg": "连接失败", "timestamp": "2024-01-01T10:00:00"},
+  {"level": "INFO", "msg": "请求成功", "timestamp": "2024-01-01T10:01:00"},
+  {"level": "WARNING", "msg": "响应超时", "timestamp": "2024-01-01T10:02:00"},
+  {"level": "ERROR", "msg": "认证失败", "timestamp": "2024-01-01T10:03:00"},
+  {"level": "INFO", "msg": "重试成功", "timestamp": "2024-01-01T10:04:00"}
+]
